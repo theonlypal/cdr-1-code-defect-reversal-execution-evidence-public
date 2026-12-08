@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoEQRW536T2LyLP0KbZTCnlhQDKtL",
+  "object": "chat.completion",
+  "created": 1795640559,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Defect: off-by-one in the “additional units” calculation.\n\n- Contract says: additional units beyond the first 4 are `max(0, n-4)` units at 3 credits each.\n- Code uses `max(0, n-5)`, which starts charging the 3-credit rate only after 5 units, undercharging for `n >= 5`.\n\nCounterexample (within 0..64):\n\n```json\n{\"n\":5,\"expected\":11,\"actual\":8}\n```\n\nExplanation: For `n=5`, expected total = `2*4 + 3*1 = 11`, but the function computes `2*4 + 3*0 = 8`.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 130,
+    "completion_tokens": 149,
+    "total_tokens": 279,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

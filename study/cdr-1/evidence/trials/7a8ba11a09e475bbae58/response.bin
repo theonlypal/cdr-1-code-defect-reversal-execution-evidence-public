@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoEQ9akiWUrEHRwRVMHVAMeqv8aek",
+  "object": "chat.completion",
+  "created": 1795640541,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Defect: The upper bound is implemented as **exclusive** (`n < 12`) but the contract requires the interval **inclusive** (`n <= 12`). As a result, `n = 12` should return `1` but returns `0`.\n\nCounterexample:\n```json\n{\"n\":12,\"expected\":1,\"actual\":0}\n```",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 113,
+    "completion_tokens": 76,
+    "total_tokens": 189,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

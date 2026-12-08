@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoEQk3ZJQ2NIXaAhwv8VerdmuDujT",
+  "object": "chat.completion",
+  "created": 1795640578,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Defect: the second marker is implemented as **13** instead of **12**, so distances to the marker at 12 are wrong for many inputs.\n\nCounterexample (within 0..64):\n\n```json\n{\"n\":12,\"expected\":0,\"actual\":1}\n```",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 117,
+    "completion_tokens": 60,
+    "total_tokens": 177,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

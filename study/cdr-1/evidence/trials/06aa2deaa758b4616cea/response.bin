@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoESZu3goJInmbKaAXxpAHXJPn5BW",
+  "object": "chat.completion",
+  "created": 1795640691,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No defects found for the stated contract over the complete input domain `n ∈ {0,…,64}`.\n\n- The function computes `abs(4-n)` and `abs(8-n)` and returns their minimum, which is exactly “distance from `n` to the nearer marker.”\n- At the tie point `n=6` (both distances 2), returning `2` is still correct since the nearer distance is 2 (either marker).\n\nNo counterexample JSON applies.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 120,
+    "completion_tokens": 102,
+    "total_tokens": 222,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

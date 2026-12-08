@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoERAgMnExclr9vMLUZVUvHU1pszv",
+  "object": "chat.completion",
+  "created": 1795640604,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No defects found for the stated input domain `n ∈ {0..64}`.\n\nReasoning: the contract translates directly to:\n\n- `q = n // 4` complete 4-hour groups → `2*q` vouchers\n- `r = n % 4` remainder hours → add `1` voucher iff `r >= 3`\n\nThe implementation:\n\n```python\nq, r = divmod(n, 4)\nreturn 2*q + int(r >= 3)\n```\n\nmatches that exactly for all integers in the domain. Therefore there is no counterexample JSON to provide.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 137,
+    "completion_tokens": 125,
+    "total_tokens": 262,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

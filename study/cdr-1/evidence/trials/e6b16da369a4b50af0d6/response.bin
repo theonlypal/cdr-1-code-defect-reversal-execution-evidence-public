@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoEQMSUS0OHKAT6PEus632t03U57Y",
+  "object": "chat.completion",
+  "created": 1795640554,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No defects found within the stated input domain (integers 0..64).\n\nReasoning:  \n- `n // 3` counts complete groups of 3 hours; multiplying by 2 gives `2` vouchers per full group.  \n- `n % 3 == 2` is true exactly when the remainder is 2 hours; `int(...)` converts that to `1` additional voucher, otherwise `0`.  \nThis matches the contract for all `n` in 0..64 (and in fact for all integers ≥ 0).\n\nTherefore there is no counterexample JSON to provide.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 133,
+    "completion_tokens": 126,
+    "total_tokens": 259,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

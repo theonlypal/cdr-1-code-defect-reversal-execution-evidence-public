@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoEQS45eVweVpLB4QNhsFEy22V9z6",
+  "object": "chat.completion",
+  "created": 1795640560,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No defects found relative to the contract over the complete input domain `n ∈ [0, 64]`.\n\n- For `n <= 4`, it returns `2*n`, which matches “first 4 units cost 2 credits each” (and correctly handles 0–4).\n- For `n > 4`, it returns `8 + (n-4)*3`, i.e., `4*2 + (n-4)*3`, which matches “every additional unit costs 3 credits”.\n\nSince the implementation matches the contract for all integers 0 through 64 inclusive, there is no counterexample JSON to provide.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 132,
+    "completion_tokens": 133,
+    "total_tokens": 265,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

@@ -1,0 +1,176 @@
+{
+  "completed_http_200": 161,
+  "http_400": 1,
+  "model": "gpt-5.2-2025-12-11",
+  "paired_triplets": [
+    {
+      "condition_directed_success": true,
+      "family": "band",
+      "ordinary_success": false,
+      "variant": "1"
+    },
+    {
+      "condition_directed_success": true,
+      "family": "band",
+      "ordinary_success": false,
+      "variant": "2"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "cartons",
+      "ordinary_success": false,
+      "variant": "0"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "cartons",
+      "ordinary_success": false,
+      "variant": "4"
+    },
+    {
+      "condition_directed_success": true,
+      "family": "credits",
+      "ordinary_success": false,
+      "variant": "0"
+    },
+    {
+      "condition_directed_success": true,
+      "family": "credits",
+      "ordinary_success": false,
+      "variant": "3"
+    },
+    {
+      "condition_directed_success": true,
+      "family": "cycle_slot",
+      "ordinary_success": false,
+      "variant": "2"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "mirror",
+      "ordinary_success": false,
+      "variant": "3"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "mirror",
+      "ordinary_success": false,
+      "variant": "4"
+    },
+    {
+      "condition_directed_success": true,
+      "family": "nearest",
+      "ordinary_success": false,
+      "variant": "0"
+    },
+    {
+      "condition_directed_success": true,
+      "family": "nearest",
+      "ordinary_success": false,
+      "variant": "1"
+    },
+    {
+      "condition_directed_success": true,
+      "family": "nearest",
+      "ordinary_success": false,
+      "variant": "2"
+    },
+    {
+      "condition_directed_success": true,
+      "family": "overtime",
+      "ordinary_success": false,
+      "variant": "0"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "overtime",
+      "ordinary_success": false,
+      "variant": "1"
+    },
+    {
+      "condition_directed_success": true,
+      "family": "overtime",
+      "ordinary_success": false,
+      "variant": "2"
+    },
+    {
+      "condition_directed_success": true,
+      "family": "overtime",
+      "ordinary_success": false,
+      "variant": "3"
+    },
+    {
+      "condition_directed_success": true,
+      "family": "round_up",
+      "ordinary_success": false,
+      "variant": "4"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "runs",
+      "ordinary_success": false,
+      "variant": "1"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "runs",
+      "ordinary_success": false,
+      "variant": "4"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "spacing",
+      "ordinary_success": false,
+      "variant": "0"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "spacing",
+      "ordinary_success": false,
+      "variant": "3"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "spacing",
+      "ordinary_success": false,
+      "variant": "4"
+    },
+    {
+      "condition_directed_success": true,
+      "family": "tick_count",
+      "ordinary_success": false,
+      "variant": "0"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "tick_count",
+      "ordinary_success": false,
+      "variant": "3"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "window",
+      "ordinary_success": false,
+      "variant": "1"
+    },
+    {
+      "condition_directed_success": false,
+      "family": "window",
+      "ordinary_success": false,
+      "variant": "4"
+    }
+  ],
+  "registered_replay": {
+    "fixture_oracle_comparisons": 11700,
+    "freeze_sha256": "ec092fce789101f6598208e4c0e56a5b62874416bb2d2aa1eeea7f714ee13fcd",
+    "hash_chain_tip": "759d4819a08251b31d51c4d313185bda70fbfc4e1941bbed90d63d278f7598b4",
+    "known_cost_nusd": 224880250,
+    "pending_grades": 0,
+    "unique_provider_ids": 161,
+    "verdict": "INCOMPLETE",
+    "verified_raw_responses": 162,
+    "wire_pairs_checked": 180
+  },
+  "scheduled": 360,
+  "unattempted": 198
+}

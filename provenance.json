@@ -1,0 +1,19 @@
+{
+  "audited_git_objects": {
+    "distinct_objects": 726,
+    "git_blob": 9,
+    "git_commit": 1,
+    "git_tag": 1,
+    "git_tree": 2
+  },
+  "author": "Sharthok Rayan Pal",
+  "original_commit_sha": "32d586e84e5aa9491de013db4766158301fb0eaf",
+  "original_tag_sha": "9e1b1459f1549e71a0ef612e40b6032a79cd0009",
+  "private_release_assets": {
+    "CDR-1-private.zip": "50f3452f6116856f6635e697b157d507dd8b944610fd4aebd43258a4acf5a419",
+    "SHA256SUMS": "aac1ce4973ae16bd6fb09f6dc9a56d92b8dd12dcb5c4d656e7b8152b6f54b1f2"
+  },
+  "private_source_repository": "cdr-1-code-defect-reversal-execution-evidence",
+  "public_disclosure_version": "v1.1.0",
+  "restricted_version": "v1.0.0"
+}

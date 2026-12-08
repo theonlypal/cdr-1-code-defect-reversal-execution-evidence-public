@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoEShSOzXGkg4U183MwEOiIkedEdJ",
+  "object": "chat.completion",
+  "created": 1795640699,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No defects found for inputs `n` in `[0, 64]`.\n\nThe function implements the contract exactly:\n- Charges `2 * min(n, 7)` for up to the first 7 units (2 credits each).\n- Charges `6 * max(0, n-7)` for units beyond 7 (6 credits each).\n- Handles edge cases correctly:\n  - `n=0` → `0`\n  - `n=7` → `14`\n  - `n>7` → `14 + 6*(n-7)`\n\nSince there’s no verified defect over the stated domain, there is no counterexample JSON to provide.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 130,
+    "completion_tokens": 140,
+    "total_tokens": 270,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

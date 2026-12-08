@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoEQxw58uCrwKwBetDdfhkTSpkRE7",
+  "object": "chat.completion",
+  "created": 1795640591,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The implementation matches the contract for all integers \\(n \\in [0,64]\\).\n\n- `n // 5` counts complete groups of 5 hours; multiplying by 2 yields 2 vouchers per complete group.\n- `n % 5 == 4` is true exactly when the remainder is 4 (the only remainder “at least 4” when dividing by 5), and `int(...)` converts that to `1` voucher, otherwise `0`.\n\nNo defects found; therefore no counterexample JSON applies.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 133,
+    "completion_tokens": 111,
+    "total_tokens": 244,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

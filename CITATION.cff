@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Please cite this version of the experimental evidence.
+authors:
+  - family-names: Pal
+    given-names: Sharthok Rayan
+title: "CDR-1 code defect reversal, complete public execution evidence"
+version: 1.1.0
+type: dataset
+date-released: 2026-12-08
+repository-code: https://github.com/theonlypal/cdr-1-code-defect-reversal-execution-evidence-public

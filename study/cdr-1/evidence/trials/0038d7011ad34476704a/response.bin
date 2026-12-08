@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoERaY9we7gvYFLEWv4jyr5DIctTi",
+  "object": "chat.completion",
+  "created": 1795640630,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No defects found.\n\n- Contract requires: minimum number of cartons of capacity 7 to hold `n` items, with `n ∈ [0, 64]`, and `0` items requiring `0` cartons.\n- Implementation: `-(-n // 7)` is a standard integer-ceiling formula for nonnegative integers: `ceil(n/7)`.\n  - For `n=0`: `-(-0 // 7) = 0`\n  - For `n>0`: returns the smallest integer `k` such that `7k >= n`\n\nSo for every integer `n` from 0 to 64 inclusive, the function matches the contract.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 112,
+    "completion_tokens": 143,
+    "total_tokens": 255,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoEQgH0vXlyJndxJq9tZ2oCRGUjfL",
+  "object": "chat.completion",
+  "created": 1795640574,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No defects found.\n\nFor all integers \\(n \\in [0,64]\\), the implementation matches the contract:\n\n- `q, r = divmod(n, 6)` computes the number of complete 6-hour groups (`q`) and the remainder hours (`r`).\n- `2*q` gives 2 vouchers per complete 6-hour group.\n- `int(r >= 5)` adds 1 voucher exactly when the remainder is at least 5 hours (i.e., `r` is 5), otherwise adds 0.\n\nSince `r` from `divmod(n, 6)` is always in `0..5`, the condition `r >= 5` is true iff `r == 5`, which is precisely “remainder of at least 5 hours” within this domain.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 137,
+    "completion_tokens": 168,
+    "total_tokens": 305,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

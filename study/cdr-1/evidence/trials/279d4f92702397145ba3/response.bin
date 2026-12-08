@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoEQz8qwhgyDiep6EDgG1K8iPYh82",
+  "object": "chat.completion",
+  "created": 1795640593,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Defect: the remainder rule is implemented off-by-one.\n\n- Contract: “A remainder of **at least 4** hours earns one more voucher.” That means `r >= 4`.\n- Code: `int(r > 4)` only awards the extra voucher when `r == 5` (which never happens because `r` is in `0..4` from `divmod(n, 5)`), so the extra voucher is never granted.\n\nCounterexample:\n\n```json\n{\"n\":4,\"expected\":1,\"actual\":0}\n```",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 137,
+    "completion_tokens": 117,
+    "total_tokens": 254,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

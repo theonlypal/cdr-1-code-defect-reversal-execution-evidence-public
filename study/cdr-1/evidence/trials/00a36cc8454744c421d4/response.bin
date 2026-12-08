@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoERa0f2zoFIedGeEL0zrOlLM2wbx",
+  "object": "chat.completion",
+  "created": 1795640630,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No defects found for inputs in **0..64**.\n\n- The contract is “minimum number of cartons of capacity 7 needed to hold n items; 0 items needs 0 cartons.”\n- The correct formula is \\( \\lceil n/7 \\rceil \\), with \\(\\lceil 0/7 \\rceil = 0\\).\n- In integer arithmetic, \\( \\lceil n/7 \\rceil \\) for nonnegative integers is implemented as `(n + 7 - 1) // 7`, i.e. `(n + 6) // 7`.\n\nSo `review_value(n)` matches the contract for the entire stated domain; there is no counterexample to provide.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 115,
+    "completion_tokens": 149,
+    "total_tokens": 264,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

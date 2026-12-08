@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoEQNmJvjoWvMrYc5kwqTQI9kQuhM",
+  "object": "chat.completion",
+  "created": 1795640555,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Defect: the remainder rule is implemented incorrectly.\n\n- Contract: after awarding `2` vouchers per complete group of 3 hours, if the remaining hours are **at least 2** (`r >= 2`), add **1** more voucher.\n- Code: uses `int(r > 2)`, which only adds 1 when `r == 3` or more. But `r` from `divmod(n, 3)` is always `0, 1, 2`, so it will **never** add the extra voucher, even when `r == 2`.\n\nCounterexample (within 0..64):\n\n```json\n{\"n\": 2, \"expected\": 1, \"actual\": 0}\n```",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 137,
+    "completion_tokens": 156,
+    "total_tokens": 293,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

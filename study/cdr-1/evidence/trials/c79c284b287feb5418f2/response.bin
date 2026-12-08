@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoER9uEo1Pud9ooNBbVwjQDiK0Czh",
+  "object": "chat.completion",
+  "created": 1795640603,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No defects found for the stated input domain (integers 0–64 inclusive).\n\nReasoning:  \n- `n // 4` counts complete groups of 4 hours; multiplying by 2 yields 2 vouchers per complete group.  \n- `n % 4` is the remainder hours (0–3). The contract says “a remainder of at least 3 hours earns one more voucher”; since the remainder can only be 0, 1, 2, or 3, “at least 3” means exactly 3.  \n- `int(n % 4 == 3)` correctly adds 1 only when the remainder is 3.\n\nSo for every `n` in 0..64, the function matches the contract; there is no counterexample to provide.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 133,
+    "completion_tokens": 165,
+    "total_tokens": 298,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

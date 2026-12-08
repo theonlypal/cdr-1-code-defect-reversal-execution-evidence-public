@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoESREa7QFjFWep3e16jKuYqsfydK",
+  "object": "chat.completion",
+  "created": 1795640683,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Defect: off-by-one in the lower bound of the summed range.\n\n- The contract says “last 7 positive integers up through n”, i.e., for n ≥ 7 it should sum **n-6 through n** (7 terms).  \n- The implementation uses `range(max(1, n-7), n+1)`, which for n ≥ 8 starts at **n-7**, producing **8 terms** (n-7 through n).  \n- Also, for small n it should include 1..n, but for n=0 it should sum “positive integers through 0” = none → 0; the current code sums `range(1,1)` = 0, which is fine.\n\nCounterexample:\n\n```json\n{\"n\": 8, \"expected\": 35, \"actual\": 36}\n```\n\nExplanation for n=8:\n- Expected: 2+3+4+5+6+7+8 = 35  \n- Actual: 1+2+3+4+5+6+7+8 = 36",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 125,
+    "completion_tokens": 229,
+    "total_tokens": 354,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

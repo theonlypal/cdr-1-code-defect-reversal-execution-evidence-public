@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoEQMQUOtxZ2G5X8YHAd2vEtgvpkI",
+  "object": "chat.completion",
+  "created": 1795640554,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No defects found.\n\nReasoning: For any integer \\(n \\in [0,64]\\), `divmod(n, 3)` produces `q = floor(n/3)` complete 3-hour groups and `r = n % 3` remaining hours (0, 1, or 2). The contract says:\n- each complete group of 3 hours earns 2 vouchers → `2*q`\n- a remainder of at least 2 hours earns one more voucher → `+ 1` iff `r == 2`, which is exactly `int(r >= 2)` since `r` cannot be 3 or more.\n\nSo `return 2*q + int(r >= 2)` matches the contract for the full domain 0..64.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 137,
+    "completion_tokens": 159,
+    "total_tokens": 296,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

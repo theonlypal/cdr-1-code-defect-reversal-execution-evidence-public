@@ -1,0 +1,1 @@
+{"clean_and_repaired_with_zero_counterexamples":120,"code_oracle_comparisons":11700,"code_versions":180,"defective_versions_with_witnesses":60,"distinct_triplets":60,"exhaustive_inputs_per_version":65,"independent_contract_families":12,"maximum_wire_bytes":953,"minimum_counterexamples_per_defective_fixture":1,"paired_wire_comparisons":180,"scheduled":360,"variants_per_family":5}

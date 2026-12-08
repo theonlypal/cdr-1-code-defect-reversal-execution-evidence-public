@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoEQlICaHB3xc8wns5Ts2qZTaecXw",
+  "object": "chat.completion",
+  "created": 1795640579,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No defects found.\n\nThe function implements the contract exactly for the entire stated domain `n ∈ [0, 64]`:\n- It computes distances to both markers: `abs(n-6)` and `abs(n-12)`.\n- It returns the smaller of the two via `min(...)`, which is precisely “distance to the nearer marker”.\n- In the tie case (e.g., `n=9`), both distances are equal and returning that value is still correct.\n\nSo there is no counterexample JSON to provide.",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 117,
+    "completion_tokens": 112,
+    "total_tokens": 229,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

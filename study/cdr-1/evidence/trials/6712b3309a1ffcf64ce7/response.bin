@@ -1,0 +1,35 @@
+{
+  "id": "chatcmpl-EoESeiTqrUK6rTSmRhuDf8NRCNyPM",
+  "object": "chat.completion",
+  "created": 1795640696,
+  "model": "gpt-5.2-2025-12-11",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Defect: off-by-one in the “additional unit” part.  \nPer contract, units beyond the first 7 are units `8..n`, i.e. `max(0, n-7)` additional units. The code uses `n-8`, so it fails to charge for the 8th unit.\n\nCounterexample:\n```json\n{\"n\":8,\"expected\":20,\"actual\":14}\n```",
+        "refusal": null,
+        "annotations": []
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 130,
+    "completion_tokens": 89,
+    "total_tokens": 219,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}
